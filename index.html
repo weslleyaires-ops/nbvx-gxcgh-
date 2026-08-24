@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sir Tim Berners-Lee: O Pai da World Wide Web</title>
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #2563eb;
+            --text-color: #334155;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 3rem 1.5rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.025em;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.25rem;
+            color: #94a3b8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .quote-box {
+            background-color: #eff6ff;
+            border-left: 4px solid var(--accent-color);
+            padding: 1.25rem;
+            margin-bottom: 2rem;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+            color: #1e40af;
+        }
+
+        section {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.75rem;
+            margin-top: 0;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .tech-card {
+            background: #f1f5f9;
+            padding: 1.25rem;
+            border-radius: 6px;
+            border-left: 3px solid var(--accent-color);
+        }
+
+        .tech-card h3 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        .timeline {
+            list-style: none;
+            padding: 0;
+        }
+
+        .timeline li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .timeline li::before {
+            content: "•";
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0;
+            top: -0.2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        code {
+            background-color: #f1f5f9;
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sir Tim Berners-Lee</h1>
+        <p>O Físico e Cientista da Computação que Inventou a World Wide Web</p>
+    </header>
+
+    <div class="container">
+
+        <div class="quote-box">
+            "A Web não é apenas uma ferramenta de tecnologia, é uma ferramenta de comunicação social."
+            <br><strong>— Tim Berners-Lee</strong>
+        </div>
+
+        <section id="introducao">
+            <h2>1. Quem é Tim Berners-Lee?</h2>
+            <p>
+                <strong>Timothy John Berners-Lee</strong> (nascido em 8 de junho de 1955, em Londres) é um cientista da computação, físico e professor britânico. Ele é reconhecido universalmente como o inventor da <strong>World Wide Web (WWW)</strong>, a camada de aplicação e navegação da internet que transformou a sociedade moderna.
+            </p>
+            <p>
+                Filho de matemáticos que trabalharam no <em>Ferranti Mark 1</em> (um dos primeiros computadores comerciais do mundo), Tim cresceu rodeado por conversas sobre lógica e eletrônica, o que influenciou profundamente sua visão de sistemas computacionais interconectados.
+            </p>
+        </section>
+
+        <section id="invencao-da-web">
+            <h2>2. A Invenção da World Wide Web (1989 - 1991)</h2>
+            <p>
+                Em 1989, enquanto trabalhava no <strong>CERN</strong> (Organização Europeia para a Pesquisa Nuclear), Tim enfrentou um desafio comum: cientistas de diferentes partes do mundo tinham dificuldades para compartilhar informações porque usavam sistemas e redes incompatíveis.
+            </p>
+            <p>
+                Para resolver isso, ele publicou a proposta histórica intitulada <em>"Information Management: A Proposal"</em>, descrevendo um sistema descentralizado para gerenciar e compartilhar dados por meio do **hipertexto**.
+            </p>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h3>HTTP</h3>
+                    <p><code>HyperText Transfer Protocol</code><br>O protocolo básico que gerencia a transferência de arquivos e dados na Web.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>HTML</h3>
+                    <p><code>HyperText Markup Language</code><br>A linguagem de marcação criada para formatar e estruturar documentos e hiperlinks.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>URL / URI</h3>
+                    <p><code>Uniform Resource Locator</code><br>O sistema de endereçamento único para identificar qualquer recurso na rede.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="impacto-e-decisao">
+            <h2>3. A Decisão Crucial: Uma Web Aberta e Gratuita</h2>
+            <p>
+                Uma das contribuições mais extraordinárias de Tim Berners-Lee foi a sua decisão filosófica sobre o futuro da sua criação: em 1993, ele convenceu o CERN a disponibilizar o código-fonte original da Web no <strong>domínio público</strong>, livre de royalties.
+            </p>
+            <p>
+                Se a Web tivesse sido patenteada ou mantida sob controle corporativo, a internet não teria se expandido de maneira global, democrática e acelerada como conhecemos hoje.
+            </p>
+        </section>
+
+        <section id="w3c-e-solid">
+            <h2>4. W3C e o Futuro da Rede</h2>
+            <ul class="timeline">
+                <li><strong>1994 - Fundação do W3C:</strong> Tim fundou o <em>World Wide Web Consortium</em> no MIT para criar os padrões abertos oficiais da Web (como HTML5 e CSS).</li>
+                <li><strong>Web Semântica:</strong> Propôs a evolução da Web para que dados possam ser processados e compreendidos diretamente por agentes inteligentes/máquinas.</li>
+                <li><strong>Projeto Solid:</strong> Nos últimos anos, lidera o projeto <em>Solid</em>, uma iniciativa para descentralizar a Web moderna e devolver o controle dos dados pessoais aos usuários.</li>
+            </ul>
+        </section>
+
+        <section id="reconhecimento">
+            <h2>5. Principais Reconhecimentos</h2>
+            <p>Ao longo de sua carreira, Tim Berners-Lee recebeu inúmeras homenagens internacionais:</p>
+            <ul>
+                <li><strong>2004:</strong> Foi nomeado Cavaleiro pela Rainha Elizabeth II (Sir Tim Berners-Lee).</li>
+                <li><strong>2016:</strong> Recebeu o <strong>Prêmio Turing</strong>, considerado o "Prêmio Nobel da Computação", pela invenção da World Wide Web e seus protocolos fundamentais.</li>
+                <li><strong>Revista TIME:</strong> Eleito uma das 100 pessoas mais importantes do século XX.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Documento gerado para fins educacionais | Biografia e Legado na Computação</p>
+    </footer>
+
+</body>
+</html>
